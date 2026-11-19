@@ -1,0 +1,22 @@
+{
+  "JSPLIT.Menu.Split": "Split at Headings",
+  "JSPLIT.Menu.Join": "Join into One Journal",
+  "JSPLIT.Dialog.Title": "Split Page: {page}",
+  "JSPLIT.Dialog.Page": "Page to Split",
+  "JSPLIT.Dialog.Level": "Split at Heading Level",
+  "JSPLIT.Dialog.LevelOption": "Heading {level} ({count} parts)",
+  "JSPLIT.Dialog.Target": "Create Parts As",
+  "JSPLIT.Dialog.Pages": "New pages in this journal",
+  "JSPLIT.Dialog.Entries": "Separate journal entries in a new folder",
+  "JSPLIT.Dialog.Nest": "Nest new pages under this page",
+  "JSPLIT.Dialog.Trim": "Remove split text from this page",
+  "JSPLIT.Dialog.TrimHint": "If unticked, this page stays as it is and the parts are copies. If ticked, only the text before the first heading stays here, and links to the moved headings are updated to point to the new parts.",
+  "JSPLIT.Dialog.Preview": "Parts",
+  "JSPLIT.Dialog.Confirm": "Split",
+  "JSPLIT.Done": "Split into {count} parts.",
+  "JSPLIT.DoneLinks": "Split into {count} parts and updated {links} links.",
+  "JSPLIT.Join.Title": "Join Journals",
+  "JSPLIT.Join.Text": "Create one journal from the {count} journals in {folder}? The original journals will not be changed.",
+  "JSPLIT.Joined": "Created {name} with {count} pages.",
+  "JSPLIT.Error.NoHeadings": "This page has no headings to split at."
+}

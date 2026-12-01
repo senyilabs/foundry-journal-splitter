@@ -8,6 +8,10 @@ In Foundry: **Add-on Modules → Install Module**, search for Journal Splitter, 
 https://github.com/senyilabs/foundry-journal-splitter/releases/latest/download/module.json
 ```
 
+## Patreon
+
+https://www.patreon.com/senyilabs
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE).
